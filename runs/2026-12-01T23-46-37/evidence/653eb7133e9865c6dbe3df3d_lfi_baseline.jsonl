@@ -1,0 +1,29 @@
+{
+  "label": "lfi_baseline",
+  "timestamp": 1796168800.3016298,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/sqli?q=1",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:46:40 GMT",
+      "content-type": "application/json",
+      "content-length": "12",
+      "connection": "close"
+    },
+    "body_length": 12,
+    "body_hash": "e5f1eb4d80664169",
+    "elapsed_ms": 58.73
+  },
+  "redacted_body_preview": "{\"ok\":true}\n"
+}

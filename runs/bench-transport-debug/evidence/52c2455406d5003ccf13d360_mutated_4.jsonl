@@ -1,0 +1,29 @@
+{
+  "label": "mutated_4",
+  "timestamp": 1796165857.2609134,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/search?q=%22%3E%3Cimg+src%3Dx+onerror%3D%22%24VF_XSS%24%22%3E",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 22:57:37 GMT",
+      "content-type": "text/html",
+      "content-length": "54",
+      "connection": "close"
+    },
+    "body_length": 54,
+    "body_hash": "3997f298b30b778a",
+    "elapsed_ms": 8.22
+  },
+  "redacted_body_preview": "<h1>Results for: \"><img src=x onerror=\"$VF_XSS$\"></h1>"
+}

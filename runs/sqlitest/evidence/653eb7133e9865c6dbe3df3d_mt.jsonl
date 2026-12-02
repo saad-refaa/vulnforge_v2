@@ -1,0 +1,29 @@
+{
+  "label": "mt",
+  "timestamp": 1796168656.7907941,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/sqli?q=%27+OR+%271%27%3D%271",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:44:16 GMT",
+      "content-type": "text/plain",
+      "content-length": "62",
+      "connection": "close"
+    },
+    "body_length": 62,
+    "body_hash": "38a98baca7d72840",
+    "elapsed_ms": 6.55
+  },
+  "redacted_body_preview": "Error: You have an error in your SQL syntax near '' OR '1'='1'"
+}

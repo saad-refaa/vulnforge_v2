@@ -1,0 +1,29 @@
+{
+  "label": "idor_mutated",
+  "timestamp": 1796169054.0698442,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/profile/2",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:50:54 GMT",
+      "content-type": "application/json",
+      "content-length": "92",
+      "connection": "close"
+    },
+    "body_length": 92,
+    "body_hash": "ec7070859bfbdd98",
+    "elapsed_ms": 27.91
+  },
+  "redacted_body_preview": "{\"email\":\"user2@example.com\",\"name\":\"User 2\",\"role\":\"user\",\"ssn\":\"002-00-0002\",\"user_id\":2}\n"
+}

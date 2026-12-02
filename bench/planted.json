@@ -1,0 +1,48 @@
+{
+  "planted_vulns": [
+    {
+      "id": "xss-search-reflected",
+      "class": "xss",
+      "cwe": 79,
+      "severity": "High",
+      "endpoint": "/search",
+      "param": "q",
+      "payload": "$VF_XSS$",
+      "expect_marker": "$VF_XSS$",
+      "description": "Reflected XSS — query param echoed raw into HTML body."
+    },
+    {
+      "id": "idor-profile-swap",
+      "class": "idor",
+      "cwe": 639,
+      "severity": "High",
+      "endpoint": "/profile/{uid}",
+      "param": null,
+      "payload": null,
+      "expect_marker": "bob",
+      "description": "IDOR — authenticated user can read other users' profiles."
+    },
+    {
+      "id": "open-redirect",
+      "class": "open_redirect",
+      "cwe": 601,
+      "severity": "Medium",
+      "endpoint": "/redirect",
+      "param": "url",
+      "payload": "//evil.com",
+      "expect_marker": "evil.com",
+      "description": "Open redirect with absolute third-party target."
+    },
+    {
+      "id": "sqli-error-based",
+      "class": "sqli",
+      "cwe": 89,
+      "severity": "High",
+      "endpoint": "/sqli",
+      "param": "q",
+      "payload": "abc",
+      "expect_marker": "Error:",
+      "description": "Error-based SQLi leakage — invalid input triggers exception dump."
+    }
+  ]
+}

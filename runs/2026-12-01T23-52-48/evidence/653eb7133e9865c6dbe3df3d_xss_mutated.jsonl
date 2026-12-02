@@ -1,0 +1,29 @@
+{
+  "label": "xss_mutated",
+  "timestamp": 1796169170.6384373,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/sqli?q=%22%3E%3Csvg%2Fonload%3D%22%24VF_XSS%24%22%3E",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:52:50 GMT",
+      "content-type": "text/plain",
+      "content-length": "76",
+      "connection": "close"
+    },
+    "body_length": 76,
+    "body_hash": "bff6e616ceda8f70",
+    "elapsed_ms": 118.62
+  },
+  "redacted_body_preview": "Error: You have an error in your SQL syntax near '\"><svg/onload=\"$VF_XSS$\">'"
+}

@@ -1,0 +1,29 @@
+{
+  "label": "open_redirect_mutated",
+  "timestamp": 1796168742.275982,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/sqli?q=https%3A%2F%2Fmalicious.example.com",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:45:42 GMT",
+      "content-type": "text/plain",
+      "content-length": "80",
+      "connection": "close"
+    },
+    "body_length": 80,
+    "body_hash": "02d1244e50ae1f32",
+    "elapsed_ms": 106.45
+  },
+  "redacted_body_preview": "Error: You have an error in your SQL syntax near 'https://malicious.example.com'"
+}

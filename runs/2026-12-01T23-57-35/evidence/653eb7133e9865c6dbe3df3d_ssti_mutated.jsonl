@@ -1,0 +1,29 @@
+{
+  "label": "ssti_mutated",
+  "timestamp": 1796169458.1453922,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/sqli?q=%23%7B7%2A7%2A7%2A7%2A7%7D",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:57:38 GMT",
+      "content-type": "text/plain",
+      "content-length": "63",
+      "connection": "close"
+    },
+    "body_length": 63,
+    "body_hash": "9e9df8f5a1b82501",
+    "elapsed_ms": 112.49
+  },
+  "redacted_body_preview": "Error: You have an error in your SQL syntax near '#{7*7*7*7*7}'"
+}

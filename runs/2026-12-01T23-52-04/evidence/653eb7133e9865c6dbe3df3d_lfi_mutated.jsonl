@@ -1,0 +1,29 @@
+{
+  "label": "lfi_mutated",
+  "timestamp": 1796169127.9255707,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/sqli?q=php%3A%2F%2Ffilter%2Fconvert.base64-encode%2Fresource%3Dindex.php",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:52:07 GMT",
+      "content-type": "text/plain",
+      "content-length": "104",
+      "connection": "close"
+    },
+    "body_length": 104,
+    "body_hash": "baab081871f5c271",
+    "elapsed_ms": 176.26
+  },
+  "redacted_body_preview": "Error: You have an error in your SQL syntax near 'php://filter/convert.base64-encode/resource=index.php'"
+}

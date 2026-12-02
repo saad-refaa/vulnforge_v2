@@ -1,0 +1,39 @@
+{
+  "label": "xss_mutated",
+  "timestamp": 1796164486.57391,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/redirect?url=//evil.com",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "openresty/1.31.8.1",
+      "date": "Tue, 01 Dec 2026 22:34:46 GMT",
+      "content-type": "text/html",
+      "transfer-encoding": "chunked",
+      "connection": "keep-alive",
+      "vary": "Accept-Encoding",
+      "last-modified": "Mon, 29 Jun 2026 20:39:59 GMT",
+      "etag": "W/\"f8b-6556a7647936a\"",
+      "strict-transport-security": "max-age=31536000",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-xss-protection": "\"1; mode=block\"",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "x-webcom-cache-status": "BYPASS",
+      "content-encoding": "gzip"
+    },
+    "body_length": 3979,
+    "body_hash": "e6242f3dfd432270",
+    "elapsed_ms": 388.52
+  },
+  "redacted_body_preview": "<HTML>\n<HEAD>\n   <meta content=\"Microsoft FrontPage 6.0\" name=\"GENERATOR\">\n   <meta content=\"FrontPage.Editor.Document\" name=\"ProgId\">\n   <META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n   <META NAME=\"GENERATOR\" CONTENT=\"Microsoft FrontPage 6.0\">\n   <title>Evil.Com - We get it...Daily.</title>\n      <style>\n     .serif { font-family: times,serif; font-size: small; }\nhidden link  { text-decoration: none; color: #FDFF28 }\n   div.Section1\n\t{page:Section1;}\nh2\n\t{margin-right:0in;\n\tmargin-left:0in;\n\tline-height:normal;\n\tfont-size:13.5pt;\n\tfont-family:Arial;\n\tfont-weight:bold}\n\n    div.bodycopy {\n        margin-left: 15%;\n        margin-right: 10%\n    }\n    \ntable.b1\n{\n    border-top: 1px solid #aaa;\n    border-left: 1px solid #aaa;\n}\n.post {\n  margin:.3em 0 25px;\n  padd"
+}

@@ -1,0 +1,30 @@
+{
+  "label": "xss_mutated",
+  "timestamp": 1796168606.5393002,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/redirect?url=%22%3E%3Cimg+src%3Dx+onerror%3D%22%24VF_XSS%24%22%3E",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 302,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:43:26 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "293",
+      "location": "%22%3E%3Cimg%20src=x%20onerror=%22$VF_XSS$%22%3E",
+      "connection": "close"
+    },
+    "body_length": 293,
+    "body_hash": "85bc3cb7bd0d68a6",
+    "elapsed_ms": 165.24
+  },
+  "redacted_body_preview": "<!doctype html>\n<html lang=en>\n<title>Redirecting...</title>\n<h1>Redirecting...</h1>\n<p>You should be redirected automatically to the target URL: <a href=\"&#34;&gt;&lt;img src=x onerror=&#34;$VF_XSS$&#34;&gt;\">&#34;&gt;&lt;img src=x onerror=&#34;$VF_XSS$&#34;&gt;</a>. If not, click the link.\n"
+}

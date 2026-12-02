@@ -1,0 +1,29 @@
+{
+  "label": "host_header_injection_baseline",
+  "timestamp": 1796168718.114504,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/profile/1",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:45:18 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "207",
+      "connection": "close"
+    },
+    "body_length": 207,
+    "body_hash": "e9639e3c4681ce85",
+    "elapsed_ms": 106.04
+  },
+  "redacted_body_preview": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n"
+}

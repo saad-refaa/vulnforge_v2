@@ -1,0 +1,29 @@
+{
+  "label": "sqli_mutated",
+  "timestamp": 1796169456.9917178,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/search?q=%27%3B+WAITFOR+DELAY+%270%3A0%3A5%27+--",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:57:37 GMT",
+      "content-type": "text/html",
+      "content-length": "49",
+      "connection": "close"
+    },
+    "body_length": 49,
+    "body_hash": "5360345af87c4e40",
+    "elapsed_ms": 90.8
+  },
+  "redacted_body_preview": "<h1>Results for: '; WAITFOR DELAY '0:0:5' --</h1>"
+}

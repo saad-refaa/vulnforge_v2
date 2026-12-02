@@ -1,0 +1,29 @@
+{
+  "label": "sqli_mutated",
+  "timestamp": 1796168717.9295382,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/sqli?q=%27%3B+WAITFOR+DELAY+%270%3A0%3A5%27+--",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:45:17 GMT",
+      "content-type": "text/plain",
+      "content-length": "78",
+      "connection": "close"
+    },
+    "body_length": 78,
+    "body_hash": "2760d7b0b796dbb0",
+    "elapsed_ms": 146.41
+  },
+  "redacted_body_preview": "Error: You have an error in your SQL syntax near ''; WAITFOR DELAY '0:0:5' --'"
+}

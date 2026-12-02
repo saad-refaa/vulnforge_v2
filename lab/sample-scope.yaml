@@ -1,0 +1,26 @@
+# VULNFORGE — example scope file
+target: https://jwt.example.com  # your scope base URL or domain
+in_scope:
+  - pattern: "domain:example.com"          # all subdomains
+  - pattern: "regex:^(?!.*\.qa).*"         # exclude QA hosts
+out_of_scope:
+  - pattern: "domain:legacy.example.com"  # decommissioned zone
+  - pattern: "regex:^https://blog\\.example\\.com/"
+auth:
+  name: user_a
+  cookie: "session=<redacted>; profile_id=42"
+multi_roles:
+  anonymous:
+    name: anonymous
+  user_b:
+    name: user_b
+    header_auth: "X-User-Token: b_secret_xyz"
+  admin:
+    name: admin
+    token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+rate_limit:
+  requests_per_second: 5.0
+  burst: 20
+safe_mode: true
+allowed_methods: [GET, HEAD, OPTIONS, POST]
+max_requests: 3000

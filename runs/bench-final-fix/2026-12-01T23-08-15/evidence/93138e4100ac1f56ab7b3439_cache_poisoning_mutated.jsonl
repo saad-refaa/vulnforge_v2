@@ -1,0 +1,30 @@
+{
+  "label": "cache_poisoning_mutated",
+  "timestamp": 1796166500.4423504,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/search?q=VULNFORGE_POISON_TEST",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0",
+      "X-Custom-cache_poisoning": "VULNFORGE_POISON_TEST"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:08:20 GMT",
+      "content-type": "text/html",
+      "content-length": "43",
+      "connection": "close"
+    },
+    "body_length": 43,
+    "body_hash": "b19c121050c51fc4",
+    "elapsed_ms": 31.26
+  },
+  "redacted_body_preview": "<h1>Results for: VULNFORGE_POISON_TEST</h1>"
+}

@@ -1,0 +1,29 @@
+{
+  "label": "open_redirect_mutated",
+  "timestamp": 1796168740.9622116,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/search?q=http%3A%2F%2Fevil.com",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:45:41 GMT",
+      "content-type": "text/html",
+      "content-length": "37",
+      "connection": "close"
+    },
+    "body_length": 37,
+    "body_hash": "24925e7c41812cd0",
+    "elapsed_ms": 126.98
+  },
+  "redacted_body_preview": "<h1>Results for: http://evil.com</h1>"
+}

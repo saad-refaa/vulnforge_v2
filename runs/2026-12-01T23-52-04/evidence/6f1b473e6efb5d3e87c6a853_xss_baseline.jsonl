@@ -1,0 +1,30 @@
+{
+  "label": "xss_baseline",
+  "timestamp": 1796169126.8106432,
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:9900/redirect?url=//evil.com",
+    "headers": {
+      "accept": "*/*",
+      "accept-encoding": "gzip, deflate",
+      "connection": "keep-alive",
+      "user-agent": "python-httpx/0.29.0"
+    },
+    "body_length": 0
+  },
+  "response": {
+    "status": 302,
+    "headers": {
+      "server": "Werkzeug/3.1.9 Python/3.13.15",
+      "date": "Tue, 01 Dec 2026 23:52:06 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "207",
+      "location": "//evil.com",
+      "connection": "close"
+    },
+    "body_length": 207,
+    "body_hash": "26664cdcb6cd3c3f",
+    "elapsed_ms": 91.85
+  },
+  "redacted_body_preview": "<!doctype html>\n<html lang=en>\n<title>Redirecting...</title>\n<h1>Redirecting...</h1>\n<p>You should be redirected automatically to the target URL: <a href=\"//evil.com\">//evil.com</a>. If not, click the link.\n"
+}
