@@ -112,3 +112,4 @@ This is a strong MVP. Known constraints that **will not be fixed in v0.1**:
 
 See `docs/LAB_RESULTS.md` after running `python bench/run.py` against the included Flask lab. Target recall >= 0.8 on planted vulns with zero findings on the control app.
 # vulnforge_v2
+# vulnforge_v2
